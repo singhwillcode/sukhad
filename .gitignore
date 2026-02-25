@@ -1,0 +1,21 @@
+# Ignore datasets
+predictor/data/
+
+# Ignore virtual environment
+.venv/
+
+# Ignore zip files
+*.zip
+
+# Ignore logs
+*.txt
+
+# Ignore model weights if any
+*.h5
+*.pkl
+# Ignore model files
+*.joblib
+
+# Ignore Python cache
+__pycache__/
+*.pyc
